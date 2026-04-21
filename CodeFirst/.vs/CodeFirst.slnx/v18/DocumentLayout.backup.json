@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\views\\teachers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\views\\teachers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\views\\courses\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\views\\courses\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\views\\courseclasses\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\views\\courseclasses\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\courseclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\courseclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|c:\\users\\huu hung\\onedrive\\m\u00E1y t\u00EDnh\\test\\codefirst\\codefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C3B2B962-3698-1BD2-5AA7-12B2CFB8C049}|CodeFirst\\CodeFirst.csproj|solutionrelative:codefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 242,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\Teachers\\Index.cshtml",
+              "RelativeDocumentMoniker": "CodeFirst\\Views\\Teachers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\Teachers\\Index.cshtml",
+              "RelativeToolTip": "CodeFirst\\Views\\Teachers\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T11:15:39.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\Students\\Index.cshtml",
+              "RelativeDocumentMoniker": "CodeFirst\\Views\\Students\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\Students\\Index.cshtml",
+              "RelativeToolTip": "CodeFirst\\Views\\Students\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T11:15:27.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\Courses\\Index.cshtml",
+              "RelativeDocumentMoniker": "CodeFirst\\Views\\Courses\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\Courses\\Index.cshtml",
+              "RelativeToolTip": "CodeFirst\\Views\\Courses\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T11:15:04.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\CourseClasses\\Index.cshtml",
+              "RelativeDocumentMoniker": "CodeFirst\\Views\\CourseClasses\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\CourseClasses\\Index.cshtml",
+              "RelativeToolTip": "CodeFirst\\Views\\CourseClasses\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T11:14:37.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CodeFirst\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CodeFirst\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-21T11:13:31.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Program.cs",
+              "RelativeDocumentMoniker": "CodeFirst\\Program.cs",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Program.cs",
+              "RelativeToolTip": "CodeFirst\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T09:44:26.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Student.cs",
+              "RelativeDocumentMoniker": "CodeFirst\\Student.cs",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Student.cs",
+              "RelativeToolTip": "CodeFirst\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T09:44:41.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Teacher.cs",
+              "RelativeDocumentMoniker": "CodeFirst\\Teacher.cs",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Teacher.cs",
+              "RelativeToolTip": "CodeFirst\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T01:34:34.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CodeFirst\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CodeFirst\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T01:05:14.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CourseClass.cs",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\CourseClass.cs",
+              "RelativeDocumentMoniker": "CodeFirst\\CourseClass.cs",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\CourseClass.cs",
+              "RelativeToolTip": "CodeFirst\\CourseClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T01:40:13.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\appsettings.json",
+              "RelativeDocumentMoniker": "CodeFirst\\appsettings.json",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\appsettings.json",
+              "RelativeToolTip": "CodeFirst\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-11T09:46:59.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CodeFirst\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CodeFirst\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T01:13:07.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CodeFirst\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\HUU HUNG\\OneDrive\\M\u00E1y t\u00EDnh\\test\\CodeFirst\\CodeFirst\\AppDbContext.cs",
+              "RelativeToolTip": "CodeFirst\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T09:46:06.901Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

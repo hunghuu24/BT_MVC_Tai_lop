@@ -1,0 +1,55 @@
+@{
+    ViewData["Title"] = "Trang chu";
+}
+
+<div class="py-4">
+    <h1 class="display-5 fw-bold mb-3">He thong quan ly dao tao</h1>
+
+    <div class="row g-3">
+        <div class="col-md-6 col-xl-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Sinh vien</h5>
+                    <p class="card-text">Quan ly thong tin sinh vien va xem danh sach dang ky hoc.</p>
+                    <a class="btn btn-primary" asp-controller="Students" asp-action="Index">Mo danh sach</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-xl-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Giao vien</h5>
+                    <p class="card-text">Quan ly giao vien va phan cong giang day cho lop hoc phan.</p>
+                    <a class="btn btn-primary" asp-controller="Teachers" asp-action="Index">Mo danh sach</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-xl-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Khoa hoc</h5>
+                    <p class="card-text">Luu tru thong tin mon hoc, ma khoa hoc va so tin chi.</p>
+                    <a class="btn btn-primary" asp-controller="Courses" asp-action="Index">Mo danh sach</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-xl-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Lop hoc phan</h5>
+                    <p class="card-text">Gan khoa hoc voi giao vien, hoc ky, phong hoc va lich hoc.</p>
+                    <a class="btn btn-primary" asp-controller="CourseClasses" asp-action="Index">Mo danh sach</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-xl-4">
+            <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title">Dang ky hoc</h5>
+                    <p class="card-text">Theo doi sinh vien dang ky lop hoc phan va trang thai hoc tap.</p>
+                    <a class="btn btn-primary" asp-controller="Enrollments" asp-action="Index">Mo danh sach</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
